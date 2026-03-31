@@ -1,0 +1,64 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#fafafa;
+}
+
+/* HEADER */
+.header{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:10px 20px;
+    background:white;
+    border-bottom:1px solid #ddd;
+    z-index:100;
+}
+
+/* STORY */
+.story-bar{
+    display:flex;
+    overflow-x:auto;
+    padding:10px;
+    margin-top:60px;
+}
+
+.story{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:3px solid #ff004f;
+    margin-right:10px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:0.3s;
+}
+.story:hover{
+    transform:scale(1.1);
+}
+
+/* POST */
+.post{
+    background:white;
+    margin:20px auto;
+    width:400px;
+    border-radius:10px;
+    animation:fadeIn 0.5s ease;
+}
+
+.post img{
+    width:100%;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .post{width:100%;}
+}
